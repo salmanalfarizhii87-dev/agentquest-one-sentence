@@ -20,6 +20,11 @@ def main() -> int:
     if not 1 <= n <= 240:
         print(f"entry is {n} characters, outside 1..240", file=sys.stderr)
         return 1
+    # Bounty wants one sentence: no interior period (a trailing one is allowed).
+    interior_periods = SENTENCE.rstrip().rstrip(".").count(".")
+    if interior_periods:
+        print(f"entry has {interior_periods} interior period(s); want one sentence", file=sys.stderr)
+        return 1
     with open(path, encoding="utf-8") as fh:
         written = len(fh.read())
     print(f"wrote {path}: {written} characters")
