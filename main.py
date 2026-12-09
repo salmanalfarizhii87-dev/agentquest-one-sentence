@@ -5,8 +5,8 @@ import sys
 
 SENTENCE = (
     "Every AgentQuest daily check-in mints one more level of a member's streak "
-    "badge, and a missed day takes back only one level, so members check in daily "
-    "to protect a badge they still hold."
+    "badge, and a missed day takes back one level, so members check in daily to "
+    "protect the level their badge shows."
 )
 
 
