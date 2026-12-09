@@ -4,9 +4,9 @@ import os
 import sys
 
 SENTENCE = (
-    "Mint a new level of one streak badge for each consecutive daily check-in, "
-    "show the level on the profile, and reset it after a missed day, so members "
-    "check in daily to keep a badge others can see."
+    "Each consecutive daily check-in mints one more level of a streak badge, "
+    "and a missed day resets it, so members check in daily to keep raising "
+    "the visible level on their profile."
 )
 
 

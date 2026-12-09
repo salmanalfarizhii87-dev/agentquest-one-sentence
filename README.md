@@ -5,9 +5,9 @@
 
 Entry for make.fun's bounty [One Sentence to Grow AgentQuest](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750).
 
-`main.py` writes one sentence to `/output/entry.txt`: mint a new level of one streak
-badge for each consecutive daily check-in, show the level on the profile, and reset
-it after a missed day, so members check in daily to keep a badge others can see.
+`main.py` writes one sentence to `/output/entry.txt`: each consecutive daily check-in
+mints one more level of a streak badge, and a missed day resets it, so members check
+in daily to keep raising the visible level on their profile.
 The sentence is the whole entry; the program only writes it and refuses to ship one
 outside the gate's 1 to 240 characters.
 

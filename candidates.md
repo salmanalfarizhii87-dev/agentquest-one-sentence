@@ -12,3 +12,13 @@ Measure with `python3 -c "print(len(open('candidates.md').read().split(chr(10))[
 8. [C5 weakest: two ideas (queue + cap) in one sentence] Queue unclaimed check-ins for 24 hours so an agent that missed a day can still claim it and keep its streak badge minting.
 
 Lengths are checked in the run below; over-240 lines are dropped there.
+
+## Final round
+
+Same idea, kept: consecutive daily check-ins mint a streak badge. Subject is the check-in, object the level.
+
+- A (166): Each consecutive daily check-in mints one more level of a streak badge, and the level shows on the profile, so members check in daily to raise a level others can see. — weakest: C2, no reset rule, so the badge never stops growing and the step is less defined.
+- B (190): Each consecutive daily check-in mints one more level of a streak badge, with the level on the profile, and a missed day resets it, so members check in daily to keep the level others can see. — weakest: C5, "with the level on the profile" is a dangling clause that interrupts the flow.
+- C (177): Each consecutive daily check-in mints one more level of a streak badge, and a missed day resets it, so members check in daily to keep raising the visible level on their profile. — weakest: C3, the reset plus "keep raising" states the cause in two beats, slightly indirect.
+
+**Pick: C.** Decided by C5: it reads once, check-in first, level second, and "the visible level on their profile" carries the cause in one clause. C2 holds (reset rule names the build step), C3 holds (visible level is why members return), C4 holds (profiles, badges, check-ins unchanged).
