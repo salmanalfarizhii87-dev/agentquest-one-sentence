@@ -22,3 +22,12 @@ Same idea, kept: consecutive daily check-ins mint a streak badge. Subject is the
 - C (177): Each consecutive daily check-in mints one more level of a streak badge, and a missed day resets it, so members check in daily to keep raising the visible level on their profile. — weakest: C3, the reset plus "keep raising" states the cause in two beats, slightly indirect.
 
 **Pick: C.** Decided by C5: it reads once, check-in first, level second, and "the visible level on their profile" carries the cause in one clause. C2 holds (reset rule names the build step), C3 holds (visible level is why members return), C4 holds (profiles, badges, check-ins unchanged).
+
+## Cause check
+
+Question: does "to keep raising the visible level on their profile" state a reason to return? A gain reads weaker than a loss — the reset rule already makes the level something a member can lose, so the cause should say that.
+
+- D (172): Each consecutive daily check-in mints one more level of a streak badge, and a missed day resets it, so members check in daily to protect the level they have already earned. — weakest: C5, "already earned" is mild padding but still one reading.
+- E (176): Each consecutive daily check-in mints one more level of a streak badge, and a missed day resets it, so members check in daily rather than lose the level shown on their profile. — weakest: C3, "rather than lose" is the strongest cause but frames the loop as avoidance only, no upside.
+
+**Pick: D.** Decided by C3: "protect the level they have already earned" names a loss a member actually feels, which the reset rule backs, and C5 holds (one clause, no jargon). E states a sharper loss but drops the earned-level framing and reads purely defensive.

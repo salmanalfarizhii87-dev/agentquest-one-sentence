@@ -5,8 +5,8 @@ import sys
 
 SENTENCE = (
     "Each consecutive daily check-in mints one more level of a streak badge, "
-    "and a missed day resets it, so members check in daily to keep raising "
-    "the visible level on their profile."
+    "and a missed day resets it, so members check in daily to protect the level "
+    "they have already earned."
 )
 
 
