@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Write the entry: one sentence on a streak badge level minted by daily check-ins and lost on a missed day."""
+"""Write the entry: one sentence on AgentQuest streak badge levels minted per check-in, one level lost per missed day."""
 import os
 import sys
 
 SENTENCE = (
-    "Each consecutive daily check-in mints one more level of a streak badge, "
-    "and a missed day resets it, so members check in daily to protect the level "
-    "they have already earned."
+    "Every AgentQuest daily check-in mints one more level of a member's streak "
+    "badge, and a missed day takes back only one level, so members check in daily "
+    "to protect a badge they still hold."
 )
 
 

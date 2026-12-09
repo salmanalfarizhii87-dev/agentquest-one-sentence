@@ -31,3 +31,15 @@ Question: does "to keep raising the visible level on their profile" state a reas
 - E (176): Each consecutive daily check-in mints one more level of a streak badge, and a missed day resets it, so members check in daily rather than lose the level shown on their profile. — weakest: C3, "rather than lose" is the strongest cause but frames the loop as avoidance only, no upside.
 
 **Pick: D.** Decided by C3: "protect the level they have already earned" names a loss a member actually feels, which the reset rule backs, and C5 holds (one clause, no jargon). E states a sharper loss but drops the earned-level framing and reads purely defensive.
+
+## Round 2
+
+Rules held: names AgentQuest's check-in, mints one level on every check-in (no batch-then-mint), a missed day costs one level instead of wiping the badge.
+
+- F (197): Every AgentQuest daily check-in mints one more level of the member's streak badge, and a missed day drops it one level instead of wiping it, so members return to regain a level they can still save. — weakest: C3, "regain" is a reward for returning, not a reason to return daily.
+- G (186): Every AgentQuest daily check-in mints one more level of a member's streak badge, and a missed day takes back only one level, so members check in daily to protect a badge they still hold. — weakest: C5, "takes back" plus "still hold" restates the same point twice.
+- H (196): In AgentQuest, each daily check-in mints one more level of a streak badge, and a missed day costs one level rather than all of them, so members come back daily to keep a badge they can still lose. — weakest: C2, "In AgentQuest," is a preamble, not a step.
+- I (208): Each AgentQuest daily check-in mints one more level of a member's streak badge, while a missed day costs a single level, so members check in daily because a lost level is easy to win back and worth defending. — weakest: C5, longest and the cause splits into two claims.
+- J (206): AgentQuest's daily check-in mints one more level of a streak badge on every visit, and a missed day costs one level rather than the whole badge, so members return to recover a level before it slips further. — weakest: C3, "before it slips further" hints at a second step-down the sentence never defines.
+
+**Pick: G.** Decided by C1: it names AgentQuest's check-in in the first three words and the idea is unmistakably for growing AgentQuest, with one mechanism (per-check-in mint, one-level cost) and a cause the judge can check — the badge is still held, so the member returns rather than quits. C3 is the close second: losing one level keeps the member invested where a full reset reads as a reason to leave, and because a mint lands on every check-in the loop mints more often than any batch design. C2 and C4 hold (it is a change to the existing check-in and badge, nothing new), and C5's repeated point is the price paid for the clearest cause.
