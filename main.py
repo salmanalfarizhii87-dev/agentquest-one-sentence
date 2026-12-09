@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the entry: one sentence on minting streak badge levels from daily check-ins."""
+"""Write the entry: one sentence on a streak badge level minted by daily check-ins and lost on a missed day."""
 import os
 import sys
 
